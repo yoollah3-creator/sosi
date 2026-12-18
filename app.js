@@ -17,7 +17,7 @@ particlesJS(
   {
     particles: {
       number: {
-        value: 12000,
+        value: 24000,
         density: {
           enable: true,
           value_area: 800,
